@@ -1,5 +1,6 @@
 # outputs and caches
 gen/
+generated/
 __pycache__/
 *.pyc
 .DS_Store

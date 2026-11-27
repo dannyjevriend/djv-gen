@@ -3,10 +3,10 @@
 # `mcp` package to it on first run.
 set -eu
 
-# Keep the package clean: no .pyc files, and renders go to a stable folder
-# outside the package unless the caller passes `out`.
+# Keep the package clean: no .pyc files. Renders go to <project>/generated,
+# resolved from the active Bionic project; set DRAWTHINGS_OUTPUT_DIR to
+# override that with a fixed folder.
 export PYTHONDONTWRITEBYTECODE=1
-export DRAWTHINGS_OUTPUT_DIR=${DRAWTHINGS_OUTPUT_DIR:-$HOME/Pictures/drawthings}
 
 DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 VENV=${DRAWTHINGS_VENV_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/djv-tools-gen/venv}

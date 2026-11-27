@@ -1,0 +1,29 @@
+{
+  "configuration": {
+    "batchCount": 1,
+    "batchSize": 1,
+    "seedMode": 2,
+    "sampler": 10,
+    "steps": 1,
+    "strength": 1,
+    "guidanceScale": 1,
+    "shift": 1,
+    "sharpness": 0,
+    "maskBlur": 2.5,
+    "maskBlurOutset": 0,
+    "preserveOriginalAfterInpaint": true,
+    "resolutionDependentShift": false,
+    "tiledDecoding": false,
+    "tiledDiffusion": false,
+    "hiresFix": false,
+    "upscalerScaleFactor": 0,
+    "loras": [],
+    "controls": [],
+    "model": "seedvr2_7b_q8p.ckpt",
+    "width": 2048,
+    "height": 2048
+  },
+  "name": "SeedVR2 7B",
+  "version": "seedvr2",
+  "source": "https://x.com/drawthingsapp/status/2051312271029309905"
+}
